@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# C++ / CUDA build artifacts
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+*.cubin
+*.ptx
+*.fatbin
+*.exp
+cmake-build-*/
+compile_commands.json
+
+# NVIDIA Nsight profiler outputs
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+*.sqlite
+*.qdstrm
+
+# Jupyter / Data / Benchmarks
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.bin
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+.env

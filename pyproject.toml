@@ -1,0 +1,28 @@
+[project]
+name = "trifold-cuda"
+version = "0.1.0"
+description = "Fused, IO-aware CUDA kernels for AlphaFold3/OpenFold3 Pairformer bottlenecks"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "torch>=2.4",
+    "numpy>=1.26",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.8",
+    "modal>=0.64",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
